@@ -29,10 +29,3 @@ The project takes user information (name, age, and price of an item) through a f
 - Result is shown inside the `<p>` element with id `output`.  
 
 ---
-
-## 💻 Usage  
-
-1. Clone the repository:  
-   ```bash
-   git clone https://github.com/NAVEENKUMARPATNANA-123/Variables-var-let-const-.git
-   cd Variables-var-let-const-
